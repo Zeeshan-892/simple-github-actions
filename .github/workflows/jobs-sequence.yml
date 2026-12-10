@@ -25,6 +25,7 @@ jobs:
         run: test -f code.js
 
   validate-html-and-js-code:
+    needs: [validate-html, validate-js]
     runs-on: ubuntu-latest
 
     steps:
