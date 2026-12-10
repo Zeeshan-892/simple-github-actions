@@ -1,5 +1,8 @@
 name: js-and-html-workflow
-on: workflow_dispatch
+on:
+  workflows_run:
+  workflow: [jobs in sequnce]
+  type: completed
 
 jobs:
   html-file-test:
