@@ -1,8 +1,9 @@
 name: js-and-html-workflow
 on:
-  workflows_run:
-  workflow: [jobs in sequnce]
-  type: completed
+  workflow_run:
+  workflows: [jobs in sequnce]
+  types:
+    - completed
 
 jobs:
   html-file-test:
