@@ -1,7 +1,5 @@
 name: js-and-html-workflow
-on:
-  push:
-  workflow_dispatch:
+on: workflow_dispatch
 
 jobs:
   html-file-test:
