@@ -1,1 +1,1 @@
-console("Hello worl
+console("Hello world")
