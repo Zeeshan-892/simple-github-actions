@@ -4,32 +4,32 @@ on:
   workflow_dispatch:
 
 jobs:
-  validate html:
-    runs-on: ubunto-latest
+  validate-html:
+    runs-on: ubuntu-latest
 
     steps:
       - name: get repositry code on VM
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: validate html file
         run: test -f index.html
 
-  validate js:
-    runs-on: ubunto-latest
+  validate-js:
+    runs-on: ubuntu-latest
 
     steps:
       - name: get repositry code
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: validate js file
         run: test -f code.js
 
-  validate html and js code:
-    runs-on: ubunto-latest
+  validate-html-and-js-code:
+    runs-on: ubuntu-latest
 
     steps:
       - name: get repositry code
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: validete html code
         run: npx htmlhint index.html
