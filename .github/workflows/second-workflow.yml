@@ -1,6 +1,7 @@
 name: my-practice-workflow
-on: push
-  workflow_dispatch
+on:
+  push:
+  workflow_dispatch:
 
 jobs:
   first-job:
