@@ -17,5 +17,6 @@ jobs:
       - name: installing the eslint
         run: npm install -g eslint
 
-      - name: checkig the changes in js
-        run: eslint .
+      - name: checking the changes in js
+        run: |
+          eslint --no-config-lookup --rule 'indent: ["error", 2]' --rule 'semi: ["error", "always"]' .
