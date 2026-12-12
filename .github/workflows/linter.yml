@@ -1,7 +1,9 @@
 name: JS Auto Linter
 on:
   push:
-    paths: "**/*.js"
+    paths:
+      - "**/*.js"
+      - ".github/workflows/**"
 
 jobs:
   #Cloning the code on runer
