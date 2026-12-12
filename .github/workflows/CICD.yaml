@@ -7,18 +7,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: building the code
-        run: echo "This is code part of CICD
+        run: echo "This is code part of CICD"
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: building the build of code
         run: echo "Building the build of CICD"
   test:
+    needs: [code, build]
     runs-on: ubuntu-latest
     steps:
       - name: testing of code
         run: echo "Tetsing part of CICD"
   deploy:
+    needs: [code, build, test]
     runs-on: ubuntu-latest
     steps:
       - name: deploying of build
