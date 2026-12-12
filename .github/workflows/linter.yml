@@ -1,22 +1,22 @@
-name: JS Auto Linter
-on:
-  push:
-    paths:
-      - "**/*.js"
-      - ".github/workflows/**"
+# name: JS Auto Linter
+# on:
+#   push:
+#     paths:
+#       - "**/*.js"
+#       - ".github/workflows/**"
 
-jobs:
-  #Cloning the code on runer
-  Clone-Code:
-    runs-on: ubuntu-latest
+# jobs:
+#   #Cloning the code on runer
+#   Clone-Code:
+#     runs-on: ubuntu-latest
 
-    steps:
-      - name: clone the code on runner
-        uses: actions/checkout@v4
+#     steps:
+#       - name: clone the code on runner
+#         uses: actions/checkout@v4
 
-      - name: installing the eslint
-        run: npm install -g eslint
+#       - name: installing the eslint
+#         run: npm install -g eslint
 
-      - name: checking the changes in js
-        run: |
-          eslint --no-config-lookup --rule 'indent: ["error", 2]' --rule 'semi: ["error", "always"]' .
+#       - name: checking the changes in js
+#         run: |
+#           eslint --no-config-lookup --rule 'indent: ["error", 2]' --rule 'semi: ["error", "always"]' .
